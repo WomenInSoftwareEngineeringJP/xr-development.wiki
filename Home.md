@@ -2,6 +2,8 @@
 
 You can find a summary of our sessions and discussion topics
 
-* [Meetup 2021-11-26](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2021-11-26)
+* [Meetup 2022-01-14](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2022-01-14)
 
 * [Meetup 2021-12-10](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2021-12-10)
+
+* [Meetup 2021-11-26](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2021-11-26)
