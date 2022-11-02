@@ -1,6 +1,6 @@
-# Welcome to the xr-development wiki!
+# 👋 Welcome to the xr-development wiki! 
 
-You can find a summary of our study sessions, members' projects, and topics of interest.
+You can find a summary of our study sessions, participants' projects, and topics of interest.
 
 * [Meetup 2022-10-07](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2022-10-07)
 
@@ -17,3 +17,6 @@ You can find a summary of our study sessions, members' projects, and topics of i
 * [Meetup 2021-12-10](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2021-12-10)
 
 * [Meetup 2021-11-26](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2021-11-26)
+
+## ✨ Member's projects ✨
+
