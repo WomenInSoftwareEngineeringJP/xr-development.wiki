@@ -1,7 +1,7 @@
 # AR Face Filter - Danu character - The Bioverse
 
 ## Lead Developer: ✨**Francesca Greetham**✨
-## Lead Designer: ✨**Freyja Sewell**✨
+### Lead Designer: ✨**Freyja Sewell**✨
 
 
 ## **What is your project inspiration?**
