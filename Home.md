@@ -2,7 +2,7 @@
 
 You can find a summary of our study sessions, participants' projects, and topics of interest.
 
-* [Meetup 2022-12-02🎅🎄](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2022-12-02)
+* [🎅🎄 Meetup 2022-12-02](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2022-12-02)
 
 * [Meetup 2022-10-07](https://github.com/WWCodeTokyo/xr-development/wiki/Meetup-2022-10-07)
 
